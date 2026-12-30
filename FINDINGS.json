@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "project": {
+    "title": "Orion Biotech Natural Polyamines",
+    "author": "Zilong Wu (武子龙); associated inflammation article: Senyan Zhang (张森燕) and Zilong Wu (武子龙)",
+    "organizations": [
+      "Orion Biotech (三极塔生物), New Zealand",
+      "Sanjita (Beijing) Biotechnology Co., Ltd. (三极塔（北京）生物科技有限公司), Beijing, China"
+    ],
+    "contact": "z.wu@orion-biotech.com",
+    "disease": "Natural polyamines, ageing and immune regulation",
+    "version": "1.0.0",
+    "date": "2026-12-31",
+    "repository": "https://github.com/fatgingercats/orion-natural-polyamines",
+    "zenodo_doi": null,
+    "preprint_pdf": "https://www.biorxiv.org/content/10.64898/2026.12.18.775053v1.full.pdf",
+    "associated_preprint_doi": "10.64898/2026.12.18.775053"
+  },
+  "findings": [
+    {
+      "finding_id": "PA-AGE-001",
+      "arm": "Ageing",
+      "domain": "Transcriptomics",
+      "author": "Zilong Wu",
+      "organization": "Orion Biotech",
+      "disease": "Natural polyamines and ageing",
+      "finding": "All six measured polyamine synthesis/eIF5A pathway genes have negative age correlations in the healthy fibroblast cohort.",
+      "evidence_type": "Public RNA-seq reanalysis",
+      "datasets": [
+        "GSE113957"
+      ],
+      "population": "Healthy fibroblast donors",
+      "sample_size": 133,
+      "primary_metrics": {
+        "AMD1_rho": -0.1887,
+        "ODC1_rho": -0.324,
+        "DOHH_rho": -0.3302,
+        "SMS_rho": -0.4003,
+        "SRM_rho": -0.455,
+        "DHPS_rho": -0.5291,
+        "AMD1_p": 0.029652030250239325,
+        "ODC1_p": 0.00014209717335469553,
+        "DOHH_p": 0.00010398884140209404,
+        "SMS_p": 1.806239060848654e-06,
+        "SRM_p": 3.7533708759477266e-08,
+        "DHPS_p": 5.853492915567503e-11
+      },
+      "statistical_significance": "Nominal Spearman p-values are recorded per gene; not corrected for multiple comparisons.",
+      "evidence_status": "Observational",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Cross-sectional donor expression is not direct enzyme activity or an intervention.",
+      "source_files": [
+        "aging/results/m3_aging_genes_gse113957.csv"
+      ],
+      "manuscript_section": "Aggregate gene correlations"
+    },
+    {
+      "finding_id": "PA-AGE-002",
+      "arm": "Ageing",
+      "domain": "Transcriptomics",
+      "author": "Zilong Wu",
+      "organization": "Orion Biotech",
+      "disease": "Natural polyamines and ageing",
+      "finding": "EZH2 and LMNA decrease with age; measured senescence and amine-oxidation markers increase.",
+      "evidence_type": "Public RNA-seq reanalysis",
+      "datasets": [
+        "GSE113957"
+      ],
+      "population": "Same healthy fibroblast donors",
+      "sample_size": 133,
+      "primary_metrics": {
+        "EZH2_rho": -0.5151,
+        "LMNA_rho": -0.2803,
+        "MAOA_rho": 0.5532,
+        "CDKN1A_rho": 0.5124,
+        "CDKN2B_rho": 0.3727,
+        "EZH2_p": 2.2500776674598148e-10,
+        "LMNA_p": 0.001085945543931642,
+        "MAOA_p": 5.038259794260553e-12,
+        "CDKN1A_p": 2.87424148717427e-10,
+        "CDKN2B_p": 9.953170344024164e-06
+      },
+      "statistical_significance": "Nominal Spearman p-values per gene.",
+      "evidence_status": "Observational",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Same cohort, correlated genes and cell culture conditions; not independent confirmation.",
+      "source_files": [
+        "aging/results/m3_aging_genes_gse113957.csv"
+      ],
+      "manuscript_section": "Aggregate gene correlations"
+    },
+    {
+      "finding_id": "PA-AGE-003",
+      "arm": "Ageing",
+      "domain": "Pathway co-variation",
+      "author": "Zilong Wu",
+      "organization": "Orion Biotech",
+      "disease": "Natural polyamines and ageing",
+      "finding": "Polyamine/eIF5A expression scores co-vary with EZH2, LMNA and senescence markers after linear age adjustment.",
+      "evidence_type": "Age-adjusted correlation",
+      "datasets": [
+        "GSE113957"
+      ],
+      "population": "Same healthy fibroblast donors",
+      "sample_size": 133,
+      "primary_metrics": {
+        "EZH2_PRC2_partial_r": 0.7776325647471602,
+        "LMNA_Lamina_partial_r": 0.6992782361335663,
+        "Senescence_p21_p15_partial_r": -0.4885454615936698,
+        "EZH2_PRC2_p": 3.526999837307402e-28,
+        "LMNA_Lamina_p": 7.88132878359258e-21,
+        "Senescence_p21_p15_p": 2.4349286407278107e-09
+      },
+      "statistical_significance": "Nominal p-values in aggregate matrix.",
+      "evidence_status": "Observational",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Residual age adjustment does not remove all confounding; not an intervention.",
+      "source_files": [
+        "aging/results/m4_age_adjusted_partial_corr.csv",
+        "aging/results/m4_age_adjusted_partial_pvals.csv"
+      ],
+      "manuscript_section": "Age-adjusted pathway correlation"
+    },
+    {
+      "finding_id": "PA-AGE-004",
+      "arm": "Ageing",
+      "domain": "Premature-ageing comparison",
+      "author": "Zilong Wu",
+      "organization": "Orion Biotech",
+      "disease": "Natural polyamines and ageing",
+      "finding": "The premature-ageing group has a higher senescence expression score than healthy youth.",
+      "evidence_type": "Welch group comparison",
+      "datasets": [
+        "GSE113957"
+      ],
+      "population": "10 HGPS samples and healthy youth comparison group",
+      "sample_size": 10,
+      "primary_metrics": {
+        "young_mean": -0.496,
+        "hgps_mean": 0.651,
+        "old_mean": 0.527,
+        "p_hgps_vs_young": 0.0037497229393540234,
+        "p_old_vs_young": 5.1945861273169e-07
+      },
+      "statistical_significance": "Nominal HGPS vs youth p=0.0037497229393540234.",
+      "evidence_status": "Observational",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Rare-disease group does not establish natural ageing mechanisms; sample size refers to HGPS arm.",
+      "source_files": [
+        "aging/results/m4_young_hgps_old_comparison.csv"
+      ],
+      "manuscript_section": "Aggregate comparison"
+    },
+    {
+      "finding_id": "PA-AGE-005",
+      "arm": "Ageing",
+      "domain": "Premature-ageing comparison",
+      "author": "Zilong Wu",
+      "organization": "Orion Biotech",
+      "disease": "Natural polyamines and ageing",
+      "finding": "The premature-ageing group does not show statistically resolved differences from healthy youth in polyamine/eIF5A, EZH2 or LMNA scores.",
+      "evidence_type": "Welch group comparison",
+      "datasets": [
+        "GSE113957"
+      ],
+      "population": "10 HGPS samples and healthy youth comparison group",
+      "sample_size": 10,
+      "primary_metrics": {
+        "PA_Synth_eIF5A_p": 0.4374059398642776,
+        "EZH2_PRC2_p": 0.1093979015393101,
+        "LMNA_Lamina_p": 0.8139283755473339
+      },
+      "statistical_significance": "All three nominal p-values exceed 0.05.",
+      "evidence_status": "Null within finite bounds",
+      "causal_validation": false,
+      "replicated": false,
+      "key_caveat": "Small group: absence of a resolved difference is not equivalence.",
+      "source_files": [
+        "aging/results/m4_young_hgps_old_comparison.csv"
+      ],
+      "manuscript_section": "Aggregate comparison"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the relevant public record and repository version."
+title: "Orion Biotech Natural Polyamines"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-31
+repository-code: "https://github.com/fatgingercats/orion-natural-polyamines"
+url: "https://github.com/fatgingercats/orion-natural-polyamines"
+authors:
+  - family-names: "Wu"
+    given-names: "Zilong"
+    affiliation: "Orion Biotech (三极塔生物), New Zealand; Sanjita (Beijing) Biotechnology Co., Ltd. (三极塔（北京）生物科技有限公司), Beijing, China"
+    email: "z.wu@orion-biotech.com"
+preferred-citation:
+  type: article
+  title: "Molecular Determinants of the Anti-inflammatory Activity of Natural Polyamines"
+  doi: "10.64898/2026.12.18.775053"
+  url: "https://doi.org/10.64898/2026.12.18.775053"
+  year: 2026
+  authors:
+    - family-names: "Zhang"
+      given-names: "Senyan"
+    - family-names: "Wu"
+      given-names: "Zilong"
